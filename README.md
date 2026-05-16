@@ -1,4 +1,4 @@
-# Smart Arduino-Based Hygiene Product Vending Machine
+# Smart Arduino-Based Hygiene Product Mini Vending Machine
 
 A cost-effective Arduino-powered vending machine prototype designed to improve access to female hygiene products in rural and underprivileged areas. The system uses a **TCS3200 Color Sensor** for currency detection and **servo motors** for automated product dispensing.
 
